@@ -1,0 +1,8 @@
+{
+  // "__WORKER_NAME__" is replaced by NicheSpur when the site is created.
+  "name": "__WORKER_NAME__",
+  "compatibility_date": "2026-01-01",
+  "assets": { "directory": "./public" },
+  "workers_dev": true,
+  "preview_urls": true
+}

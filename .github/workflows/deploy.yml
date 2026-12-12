@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: nichespur/deploy-action@824cc1d9316730666e1df015d23ed5c4f8011f12 # v1
+      - uses: nichespur/deploy-action@1709f9c16bddf58848b907138e3d9845be8dd54a # v1
         with:
           mode: production
           cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
